@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV – Kossi Kossivi Tinè</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="global-header">
+      <div class="logo">KKT</div>
+
+      <div class="header-controls">
+        <div class="control">
+          <span data-i18n="toolbar.theme">Thème</span>
+          <button id="theme-toggle" class="toggle-btn" type="button">
+            Mode sombre
+          </button>
+        </div>
+
+        <div class="control">
+          <span data-i18n="toolbar.language">Langue</span>
+          <select id="language-select">
+            <option value="fr">FR</option>
+            <option value="en">EN</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main class="resume">
+      <!-- Colonne gauche -->
+      <aside class="sidebar">
+        <div class="profile-card">
+          <img
+            class="avatar"
+            src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=400"
+            alt="Photo de profil"
+          />
+          <h1 class="name">Kossi<br />Kossivi Tinè</h1>
+          <p class="role" data-i18n="header.subtitle">
+            Graphiste • Développeur web
+          </p>
+        </div>
+
+        <section>
+          <h2 class="section-title" data-i18n="sidebar.education">
+            Éducation
+          </h2>
+
+          <div class="item">
+            <h3 class="item-title" data-i18n="sidebar.bachelorTitle">
+              Bachelor de design
+            </h3>
+            <p class="item-subtitle" data-i18n="sidebar.bachelorSchool">
+              Really Great University
+            </p>
+            <p class="item-meta">
+              2012–2016 · 123 Anywhere St, Any City
+            </p>
+          </div>
+
+          <div class="item">
+            <h3 class="item-title" data-i18n="sidebar.masterTitle">
+              Master de design
+            </h3>
+            <p class="item-subtitle" data-i18n="sidebar.masterSchool">
+              Really Great University
+            </p>
+            <p class="item-meta">
+              2016–2020 · 123 Anywhere St, Any City
+            </p>
+          </div>
+        </section>
+
+        <section>
+          <h2 class="section-title" data-i18n="sidebar.certifications">
+            Certifications
+          </h2>
+          <ul class="bullet-list">
+            <li data-i18n="sidebar.cert1">
+              Certified Graphic Designer
+            </li>
+            <li data-i18n="sidebar.cert2">
+              User Experience (UX) Design Certificate
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="section-title" data-i18n="sidebar.skills">
+            Compétences
+          </h2>
+          <ul class="tag-list">
+            <li data-i18n="sidebar.skill1">Organisation</li>
+            <li data-i18n="sidebar.skill2">Créativité</li>
+            <li data-i18n="sidebar.skill3">Travail d'équipe</li>
+            <li data-i18n="sidebar.skill4">Respect des délais</li>
+            <li data-i18n="sidebar.skill5">Esprit critique</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="section-title" data-i18n="sidebar.languages">
+            Langues
+          </h2>
+          <ul class="bullet-list">
+            <li data-i18n="sidebar.lang1">Français (natif)</li>
+            <li data-i18n="sidebar.lang2">Anglais (professionnel)</li>
+            <li data-i18n="sidebar.lang3">Éwé</li>
+          </ul>
+        </section>
+      </aside>
+
+      <!-- Colonne droite -->
+      <section class="content">
+        <section class="contact-bar">
+          <div class="contact-item">
+            <span class="contact-label" data-i18n="contact.phone">
+              Téléphone
+            </span>
+            <a href="tel:+22892010845">+228 92 01 08 45</a>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <a href="mailto:kossivitinek@gmail.com">
+              kossivitinek@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label" data-i18n="contact.website">
+              Site web
+            </span>
+            <a href="https://www.reallygreatsite.com" target="_blank">
+              reallygreatsite.com
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label" data-i18n="contact.address">
+              Adresse
+            </span>
+            <span>Agoe-Fiovi, Lomé – Togo</span>
+          </div>
+        </section>
+
+        <section id="about" class="card">
+          <h2 class="section-title" data-i18n="main.aboutTitle">
+            À propos de moi
+          </h2>
+          <p data-i18n="main.aboutText">
+            Je suis un graphiste et développeur web passionné, spécialisé
+            dans la création d’expériences visuelles modernes, claires et
+            efficaces. J’aime transformer des idées en interfaces élégantes,
+            faciles à utiliser et adaptées aux besoins des utilisateurs.
+          </p>
+        </section>
+
+        <section id="experience" class="card">
+          <h2 class="section-title" data-i18n="main.experienceTitle">
+            Expérience
+          </h2>
+
+          <article class="timeline-item">
+            <header>
+              <div>
+                <h3 data-i18n="main.exp1Role">Graphic designer</h3>
+                <p class="muted" data-i18n="main.exp1Company">
+                  Aldenaire &amp; Partners
+                </p>
+              </div>
+              <p class="muted" data-i18n="main.exp1Dates">
+                Jan 2021 – Jan 2022
+              </p>
+            </header>
+            <p class="muted" data-i18n="main.exp1Text">
+              Création d’identités visuelles complètes, de supports
+              imprimés et de maquettes web. Collaboration avec les équipes
+              marketing pour concevoir des campagnes cohérentes sur
+              différents supports.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <header>
+              <div>
+                <h3 data-i18n="main.exp2Role">Graphic designer</h3>
+                <p class="muted" data-i18n="main.exp2Company">
+                  Warner &amp; Spencer
+                </p>
+              </div>
+              <p class="muted" data-i18n="main.exp2Dates">
+                Jan 2020 – Dec 2020
+              </p>
+            </header>
+            <p class="muted" data-i18n="main.exp2Text">
+              Conception de maquettes de sites web responsives et
+              optimisation des visuels pour les réseaux sociaux.
+              Participation à l’amélioration continue de la charte
+              graphique de l’entreprise.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <header>
+              <div>
+                <h3 data-i18n="main.exp3Role">Graphic designer</h3>
+                <p class="muted" data-i18n="main.exp3Company">
+                  Ingoude Company
+                </p>
+              </div>
+              <p class="muted" data-i18n="main.exp3Dates">
+                Jan 2017 – Dec 2019
+              </p>
+            </header>
+            <p class="muted" data-i18n="main.exp3Text">
+              Réalisation de supports de communication variés (affiches,
+              brochures, bannières web) et adaptation des créations aux
+              contraintes techniques d’impression et du digital.
+            </p>
+          </article>
+        </section>
+
+        <section id="references" class="card">
+          <h2 class="section-title" data-i18n="main.referencesTitle">
+            Références
+          </h2>
+          <div class="references-grid">
+            <div class="reference">
+              <p class="reference-name">Alfredo Torres</p>
+              <p class="muted" data-i18n="main.ref1Role">
+                Directeur, Aldenaire &amp; Partners
+              </p>
+              <a href="tel:+1234567890" class="muted">+123-456-7890</a>
+            </div>
+
+            <div class="reference">
+              <p class="reference-name">Harumi Kobayashi</p>
+              <p class="muted" data-i18n="main.ref2Role">
+                CEO, Ingoude Company
+              </p>
+              <a href="tel:+1234567890" class="muted">+123-456-7890</a>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
